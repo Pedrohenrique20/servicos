@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <title>Painel de Serviços & Manutenções</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Serviços & Manutenções</h1>
+
+    <div class="grid">
+
+        <!-- Adicionar / Editar -->
+        <section class="card">
+            <h2 id="formTitle">Adicionar Serviço</h2>
+
+            <input type="hidden" id="editIndex">
+
+            <label>Data:</label>
+            <input id="data" type="date">
+
+            <label>Horário:</label>
+            <input id="hora" type="time">
+            <label class="inline">
+                <input type="checkbox" id="diaTodo"> Dia todo
+            </label>
+
+            <label>Endereço / Local:</label>
+            <input id="local" type="text" placeholder="Ex: Rua X, Nº 123">
+
+            <label>Inquilino:</label>
+            <input id="Inquilino" type="text" placeholder="Nome do Inquilino">
+
+            <label>Serviço:</label>
+            <input id="descricao" type="text" placeholder="Ex: Troca de fechadura">
+
+            <label>Detalhes (opcional):</label>
+            <input id="detalhes" type="text" placeholder="Ex: Chave deixada embaixo da porta">
+
+            <label>Prioridade:</label>
+            <select id="prioridade">
+                <option value="Alta">Alta</option>
+                <option value="Média" selected>Média</option>
+                <option value="Baixa">Baixa</option>
+            </select>
+
+            <button id="btnAdd">Adicionar Serviço</button>
+            <button id="btnSalvarEdicao" class="hidden">Salvar Edição</button>
+            <button id="btnCancelarEdicao" class="hidden cancel">Cancelar</button>
+        </section>
+
+        <!-- Lista -->
+        <section class="card">
+            <h2>Agenda do Dia</h2>
+            
+            <input id="dataBusca" type="date">
+            <button id="btnBuscar">Buscar</button>
+
+            <ul id="lista"></ul>
+        </section>
+
+        <!-- Resumo -->
+        <section class="card">
+            <h2>Resumo Diário</h2>
+            <textarea id="resumo" rows="12"></textarea>
+
+            <button id="copiarResumo">Copiar Resumo</button>
+            <button id="btnWhats" style="background:#25D366;">Enviar via WhatsApp</button>
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
